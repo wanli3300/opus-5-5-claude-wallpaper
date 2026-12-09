@@ -2,7 +2,7 @@
 
 > **Zero-Dependency HTML5 Canvas 2D Audio-Reactive Wallpaper for Wallpaper Engine**  
 > Native `3440×1440` (21:9 WQHD) · Adaptive `16:9` / `32:9` · True `60fps` · Exact `60s` Bit-Identical Loop  
-> **[在线实时试玩 / Live Demo (Daylight)](https://wanli3300.github.io/opus-5-5-claude-wallpaper/?demo=1)** · **[暗夜模式 / Nocturne Demo](https://wanli3300.github.io/opus-5-5-claude-wallpaper/?theme=noc&demo=1)**
+> **[在线实时试玩 / Live Demo (Daylight)](https://wanli3300.github.io/opus-5-5-claude-wallpaper/?demo=1)** · **[暗夜模式 / Nocturne Demo](https://wanli3300.github.io/opus-5-5-claude-wallpaper/?theme=noc&demo=1)** · **[Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008)**
 
 <p align="center">
   <img src="docs/preview_readme.gif" alt="OPUS 5.5 // CLAUDE Animated Preview" width="88%" />
@@ -57,7 +57,7 @@
 
 ### 1. Wallpaper Engine（推荐）
 
-- **Steam 创意工坊**：发布后在此补充 Workshop 订阅链接。
+- **Steam 创意工坊**：[https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008](https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008)（Steam 内直接搜索 `OPUS 5.5 CLAUDE 裂界琴弦`）
 - **本地导入**：
   1. 下载本仓库（或直接拉取 `index.html`、`project.json`、`preview.jpg` 三个文件到同一文件夹）。
   2. 将该文件夹放入 `...\wallpaper_engine\projects\myprojects\opus_5_5_concerto_3440\`。

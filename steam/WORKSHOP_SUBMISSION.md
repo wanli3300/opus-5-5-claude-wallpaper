@@ -93,7 +93,7 @@ OPUS 5.5 // CLAUDE — Concerto for Strings
 ```text
 壁纸已免费开源并上架 Wallpaper Engine（纯前端单文件 HTML5 网页壁纸，显存占用极低，支持 21:9 / 16:9 / 32:9 自适应、日/夜双主题、鼠标视差、128 段立体声音乐监听与自定义开关）：
 
-✦ Steam 创意工坊：<填你的 Steam 链接>（直接搜索：OPUS 5.5 CLAUDE 裂界琴弦）
+✦ Steam 创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008（直接搜索：OPUS 5.5 CLAUDE 裂界琴弦）
 ✦ GitHub 开源仓库（CC BY-NC 4.0）：https://github.com/wanli3300/opus-5-5-claude-wallpaper
 ✦ 在线网页试玩（含模拟音律，可按 T 切暗夜）：https://wanli3300.github.io/opus-5-5-claude-wallpaper/?demo=1
 
