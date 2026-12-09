@@ -1,0 +1,29 @@
+# Rendered showcase videos, Steam-only large GIF & temporary build outputs
+dist/
+steam/*.gif
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.bin
+
+# Keep ONLY the production 3K master character cutout in assets/
+assets/*
+!assets/v5_a1_full_cutout.png
+
+# Local exploratory drafts & one-off asset pipeline scripts
+foundation.html
+foundation_a.html
+scripts/cutout.py
+scripts/recolor_comp.py
+scripts/stitch_3k.py
+scripts/__pycache__/
+*.pyc
+*.bak
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

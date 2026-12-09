@@ -1,0 +1,129 @@
+{
+  "contentrating": "Everyone",
+  "description": "OPUS 5.5 // CLAUDE — Concerto for Strings · Op. V No. 5\n原生 3440×1440 (21:9 带鱼屏，自适应 16:9 / 32:9) · 60fps 零依赖 HTML5 Canvas 2D 音乐律动纯代码动态壁纸\n\n✦ 核心亮点\n• 日/夜双主题自由切换：Daylight 典藏暖白美术纸（#F4F1EC） / Nocturne 暗红丝绒夜幕（#160C12）\n• 真·128段立体声音乐监听：低音量自适应提亮 + 底噪门控（静音零抽动、播歌即唤醒）\n  - 72 线极坐标星盘频谱冠 + 共鸣盘底鼓涟漪 + 左侧双声道 L/R VU 电平\n  - { 音乐会大谱表：48 根垂直谐波音符杆 + 实时 L/R 双向频谱丝带 + 动态强弱记号 (pp → fff)\n  - 24 段对数瑞士频谱（重力峰值帽）+ 五乐章主导频段高亮 (A4 = 440 Hz)\n• 物理驻波大提琴弦：静音绷直、播歌时在左手按弦点与琴码间高张力平行微颤 + 旋转菱形弓弦冲击波\n• 实时声学与模型遥测：四弦总张力 (570.0 N → 620+ N)、实时弓压 (BOW N)、主峰频点 (PEAK HZ)、自适应 Effort 档位 (MEDIUM → MAX)\n• 2.5D 视窗鼠标视差：固定瑞士网格画框，发丝三维编织 OPUS 5.5，背景光束与水印反向景深移动\n• 可选 53.13° 语义反色幕布（默认关闭，人脸保护隔离层避让空白人脸，可在右侧属性开启）\n\n━━━━━━━━━━━━━━\nZero-dependency single-file HTML5 Canvas 2D audio-reactive wallpaper (native 3440×1440 21:9, adaptive 16:9 / 32:9, 60fps).\nFeatures Daylight & Nocturne themes, 128-bin stereo FFT polar astrolabe & Grand Staff visualizer, bowed cello standing-wave strings, live tension/bow-force/effort telemetry, and 2.5D mouse parallax.\n\n✦ 致谢 / Credits\n• 制作 / Production: Author × Gemini 4 Neon (Antigravity)\n• 形象来源 / Character Design: @ZipZipPipe (adapted into solo cello concert form)\n• 风格与架构致敬 / Reference: Project Argon (h5-wallpapers by @高锰酸猫, CC BY-NC 4.0) & Josef Müller-Brockmann Musica Viva\n• GitHub / Live Preview: https://github.com/wanli3300/opus-5-5-claude-wallpaper\n• Non-commercial fan artwork (CC BY-NC 4.0), not affiliated with Anthropic.",
+  "file": "index.html",
+  "general": {
+    "audioprocessing": true,
+    "properties": {
+      "theme_mode": {
+        "index": 0,
+        "options": [
+          {
+            "label": "Daylight 典藏暖白纸底",
+            "value": "day"
+          },
+          {
+            "label": "Nocturne 暗红丝绒夜幕",
+            "value": "noc"
+          }
+        ],
+        "order": 100,
+        "text": "主题配色 / Theme Palette",
+        "type": "combo",
+        "value": "day"
+      },
+      "string_mode": {
+        "index": 1,
+        "options": [
+          {
+            "label": "律动谐振（默认：静音绷直 / 播放微颤）",
+            "value": "beat"
+          },
+          {
+            "label": "绷直贯通（Straight）",
+            "value": "straight"
+          },
+          {
+            "label": "持续波弦（Wave）",
+            "value": "wave"
+          }
+        ],
+        "order": 101,
+        "text": "琴弦动态 / String Mode",
+        "type": "combo",
+        "value": "beat"
+      },
+      "audio_sensitivity": {
+        "fraction": true,
+        "index": 2,
+        "max": 3.0,
+        "min": 0.2,
+        "order": 102,
+        "precision": 2,
+        "step": 0.05,
+        "text": "音乐律动灵敏度 / Audio Sensitivity",
+        "type": "slider",
+        "value": 1.25
+      },
+      "animation_speed": {
+        "fraction": true,
+        "index": 3,
+        "max": 2.5,
+        "min": 0.2,
+        "order": 103,
+        "precision": 2,
+        "step": 0.05,
+        "text": "基础动画速率 / Motion Speed",
+        "type": "slider",
+        "value": 1.0
+      },
+      "parallax_strength": {
+        "fraction": true,
+        "index": 4,
+        "max": 2.0,
+        "min": 0.0,
+        "order": 104,
+        "precision": 2,
+        "step": 0.05,
+        "text": "鼠标视差强度 / Mouse Parallax",
+        "type": "slider",
+        "value": 1.0
+      },
+      "paper_grain": {
+        "fraction": true,
+        "index": 5,
+        "max": 1.5,
+        "min": 0.0,
+        "order": 105,
+        "precision": 2,
+        "step": 0.05,
+        "text": "美术纸颗粒强度 / Paper Grain",
+        "type": "slider",
+        "value": 0.65
+      },
+      "show_masks": {
+        "index": 6,
+        "order": 106,
+        "text": "负空间白块切割 / Negative-Space Masks",
+        "type": "bool",
+        "value": true
+      },
+      "inversion_sweep": {
+        "index": 7,
+        "order": 107,
+        "text": "周期斜切反色幕布 / Diagonal Inversion Sweep",
+        "type": "bool",
+        "value": false
+      },
+      "show_clock": {
+        "index": 8,
+        "order": 108,
+        "text": "右上角实时时钟 / Live Clock",
+        "type": "bool",
+        "value": true
+      }
+    },
+    "supportsaudioprocessing": true
+  },
+  "preview": "preview.jpg",
+  "schemecolor": "1.000 0.420 0.239",
+  "supportsaudioprocessing": true,
+  "tags": [
+    "Abstract",
+    "Anime",
+    "Music"
+  ],
+  "title": "【OPUS 5.5】CLAUDE 裂界琴弦 动态壁纸｜3440×1440 (21:9) 60fps",
+  "type": "web",
+  "version": 3
+}
